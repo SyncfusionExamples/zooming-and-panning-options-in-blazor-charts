@@ -4,52 +4,63 @@
 
 This sample demonstrates how to configure zooming and panning interactions in a Syncfusion [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts). The implementation showcases how users can focus on selected chart regions, navigate across large datasets, and interact with chart data through zooming and panning operations. The sample also illustrates zoom toolbar customization, zoom mode configuration, and automatic interval calculation for improved readability while exploring chart data.
 
-## Key Features
+## Features
 
-- Demonstrates zooming support in the Syncfusion Blazor `SfChart` component.
-- Configures chart zoom behavior through chart zoom settings.
-- Shows how to enable and customize zooming modes for chart interaction.
-- Demonstrates toolbar options used for zoom-related actions.
-- Includes panning functionality to navigate between zoomed chart regions.
-- Demonstrates automatic interval calculation for zoomed chart areas.
-- Uses sample chart data to visualize changes while zooming and panning.
-- Illustrates interactive chart exploration without modifying the underlying data source.
+- **Zooming support** - Enables users to zoom into specific chart regions for detailed data analysis.
+- **Panning functionality** - Allows navigation across zoomed chart areas without resetting the view.
+- **Mouse wheel zooming** - Demonstrates zooming chart data using mouse wheel interactions for a seamless user experience.
+- **Selection zooming** - Supports selecting a region within the chart to focus on a specific data range.
+- **Pinch zooming support** - Provides touch-friendly zooming interactions for mobile and tablet devices.
+- **Interactive data exploration** - Helps users examine large datasets by focusing on areas of interest.
+- **Improved data visibility** - Makes densely populated data easier to analyze through zoom and navigation capabilities.
+- **Customizable zoom settings** - Demonstrates configuring zoom modes, zoom factors, and interaction behaviors.
+- **Syncfusion Chart integration** - Showcases zooming and panning capabilities available in the Syncfusion Blazor Chart component.
+- **Analytics and dashboard scenario** - Provides a practical solution for financial charts, performance dashboards, and time-series visualizations that require detailed data inspection.
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the verified solution file `ZoomingAndPanning.sln`.
-3. Restore all NuGet packages.
-4. Set the appropriate startup project if Visual Studio does not automatically select it. 
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
-7. The application will launch using the local URL configured in the project's launch settings.
+* Checkout this project to a location in your disk.
+* Open the project (`ZoomingAndPanning.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the folder containing `ZoomingAndPanning.csproj`.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `ZoomingAndPanning.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
-## Support and Feedback
+## References
+
+**Documentation**: https://help.syncfusion.com/chart-sdk/blazor/charts/zooming
+
+**Online Example**: https://blazor.syncfusion.com/demos/chart/zooming?theme=fluent2
+
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- For feature documentation, see the Syncfusion Blazor Chart Zooming documentation: https://help.syncfusion.com/chart-sdk/blazor/charts/zooming
 
 ## License
 
